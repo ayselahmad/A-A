@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\aysel.ahmadova\\Desktop\\BE303\\AAStore\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FDCDAF35-36CF-426B-B0AA-F8D3225EF6EB}|AAStore\\AAStore.csproj|c:\\users\\aysel.ahmadova\\desktop\\be303\\aastore\\aastore\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDCDAF35-36CF-426B-B0AA-F8D3225EF6EB}|AAStore\\AAStore.csproj|solutionrelative:aastore\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDCDAF35-36CF-426B-B0AA-F8D3225EF6EB}|AAStore\\AAStore.csproj|c:\\users\\aysel.ahmadova\\desktop\\be303\\aastore\\aastore\\data\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDCDAF35-36CF-426B-B0AA-F8D3225EF6EB}|AAStore\\AAStore.csproj|solutionrelative:aastore\\data\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDCDAF35-36CF-426B-B0AA-F8D3225EF6EB}|AAStore\\AAStore.csproj|c:\\users\\aysel.ahmadova\\desktop\\be303\\aastore\\aastore\\data\\contexts\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDCDAF35-36CF-426B-B0AA-F8D3225EF6EB}|AAStore\\AAStore.csproj|solutionrelative:aastore\\data\\contexts\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDCDAF35-36CF-426B-B0AA-F8D3225EF6EB}|AAStore\\AAStore.csproj|c:\\users\\aysel.ahmadova\\desktop\\be303\\aastore\\aastore\\migrations\\20251219111500_addedsellercolumntoproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDCDAF35-36CF-426B-B0AA-F8D3225EF6EB}|AAStore\\AAStore.csproj|solutionrelative:aastore\\migrations\\20251219111500_addedsellercolumntoproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDCDAF35-36CF-426B-B0AA-F8D3225EF6EB}|AAStore\\AAStore.csproj|c:\\users\\aysel.ahmadova\\desktop\\be303\\aastore\\aastore\\migrations\\20251219105150_initialize.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDCDAF35-36CF-426B-B0AA-F8D3225EF6EB}|AAStore\\AAStore.csproj|solutionrelative:aastore\\migrations\\20251219105150_initialize.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "20251219111500_AddedSellerColumnToProduct.cs",
+              "DocumentMoniker": "C:\\Users\\aysel.ahmadova\\Desktop\\BE303\\AAStore\\AAStore\\Migrations\\20251219111500_AddedSellerColumnToProduct.cs",
+              "RelativeDocumentMoniker": "AAStore\\Migrations\\20251219111500_AddedSellerColumnToProduct.cs",
+              "ToolTip": "C:\\Users\\aysel.ahmadova\\Desktop\\BE303\\AAStore\\AAStore\\Migrations\\20251219111500_AddedSellerColumnToProduct.cs",
+              "RelativeToolTip": "AAStore\\Migrations\\20251219111500_AddedSellerColumnToProduct.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T11:15:01.306Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "20251219105150_Initialize.cs",
+              "DocumentMoniker": "C:\\Users\\aysel.ahmadova\\Desktop\\BE303\\AAStore\\AAStore\\Migrations\\20251219105150_Initialize.cs",
+              "RelativeDocumentMoniker": "AAStore\\Migrations\\20251219105150_Initialize.cs",
+              "ToolTip": "C:\\Users\\aysel.ahmadova\\Desktop\\BE303\\AAStore\\AAStore\\Migrations\\20251219105150_Initialize.cs",
+              "RelativeToolTip": "AAStore\\Migrations\\20251219105150_Initialize.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA1wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T10:51:51.609Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\aysel.ahmadova\\Desktop\\BE303\\AAStore\\AAStore\\Data\\Contexts\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "AAStore\\Data\\Contexts\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\aysel.ahmadova\\Desktop\\BE303\\AAStore\\AAStore\\Data\\Contexts\\AppDbContext.cs",
+              "RelativeToolTip": "AAStore\\Data\\Contexts\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T06:44:12.392Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\aysel.ahmadova\\Desktop\\BE303\\AAStore\\AAStore\\Data\\Entities\\Product.cs",
+              "RelativeDocumentMoniker": "AAStore\\Data\\Entities\\Product.cs",
+              "ToolTip": "C:\\Users\\aysel.ahmadova\\Desktop\\BE303\\AAStore\\AAStore\\Data\\Entities\\Product.cs",
+              "RelativeToolTip": "AAStore\\Data\\Entities\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T06:28:43.992Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\aysel.ahmadova\\Desktop\\BE303\\AAStore\\AAStore\\Program.cs",
+              "RelativeDocumentMoniker": "AAStore\\Program.cs",
+              "ToolTip": "C:\\Users\\aysel.ahmadova\\Desktop\\BE303\\AAStore\\AAStore\\Program.cs",
+              "RelativeToolTip": "AAStore\\Program.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAACgAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T06:23:50.216Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
